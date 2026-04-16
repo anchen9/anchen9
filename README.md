@@ -13,11 +13,11 @@ I'm currently a junior at **Cornell University** studying **Computer Science** w
 - a listserv aggregator product [(Cornell Loop)](https://github.com/cornell-dti/cornell-loop) with a web-dashboard and browser extension as part of DTI! 
 
 ### 🌱📚🏫 Currently Learning:
-Operating Systems • AI reasoning • Stochastic Modeling • AI product design
+- Operating Systems • AI reasoning • Stochastic Modeling • AI product design
 
 ---
 
 ### 🧰 Skills
-💻 Languages: Java · Python · TypeScript · JavaScript · SQL  
-⚙️ Frameworks: React · Express · Pandas · NumPy  
-🛠️ Tools: Git · Firebase · Figma · Linear · Tableau
+- 💻 Languages: Java · Python · TypeScript · JavaScript · SQL  
+- ⚙️ Frameworks: React · Express · Pandas · NumPy  
+- 🛠️ Tools: Git · Firebase · Figma · Linear · Tableau
